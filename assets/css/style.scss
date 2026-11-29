@@ -80,6 +80,48 @@ hr.style-two {
   vertical-align: middle;
 }
 
+/* The tooltip is placed against the heading (or the note) that holds the tag,
+   not the tag itself, so it cannot run off the side of a narrow screen. */
+.post-list .slop-post h3,
+.slop-switch-note {
+  position: relative;
+}
+
+.slop-tag[data-tip] {
+  cursor: help;
+
+  &::after {
+    content: attr(data-tip);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    width: max-content;
+    max-width: min(28em, 100%);
+    margin-top: 0.4em;
+    padding: 0.45em 0.7em;
+    border-radius: 6px;
+    background: $text-color;
+    color: $background-color;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: normal;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.12s;
+  }
+
+  &:hover::after,
+  &:focus::after {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
 .post-list .slop-post .post-link {
   display: inline;
   margin-right: 0.3em;
