@@ -1,6 +1,6 @@
 ---
 title: "Why the starts of words were cut off: finding where a synthesized syllable begins"
-date: 2026-11-30 19:45:00 -0500
+date: 2026-11-30 18:55:00 -0500
 custom_excerpt: |
   The game's words were losing their starts. Three causes, found with a phonetic aligner standing in for ears, and what fixed them.
 tag: slop
