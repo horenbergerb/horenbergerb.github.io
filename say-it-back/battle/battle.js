@@ -12,7 +12,7 @@ import { createAudio } from './audio.js';
 import { clipOf, clipFor, clipsFor, layOut, giveWay } from '../clips.js';
 import { CHARS } from './chars.js';
 import { LOOP, MIN_HITS, STRAY, rng, notesOf, heat, tally, judgeNote, judgePresses, cpuTake, makeFlip, plainFlip, rankOf } from './brain.js';
-import { encodeBattle, decodeBattle, cleanName, flipToText, textToFlip, newId, forSending, outcome, records, remember, LINK_VERSION } from './friend.js';
+import { encodeBattle, decodeBattle, cleanName, flipToText, textToFlip, newId, forSending, outcome, records, remember, pressMs, LINK_VERSION } from './friend.js';
 
 const Q = new URLSearchParams(location.search);
 const VENDOR = Q.get('vendor'); // tests point this at local copies of the two speech libraries
@@ -226,7 +226,7 @@ function endRun(finished) {
   r.bus.gain.setTargetAtTime(0, A.ctx.currentTime, 0.03); setTimeout(() => r.bus.disconnect(), 400);
   if (!finished) { r.reject(ABORT); return; }
   const result = r.resp ? { ...tally(r.resp.notes, r.strays), presses: r.presses, notes: r.resp.notes.map(({ state, delta, points, step, lane }) => ({ state, delta, points, step, lane })) } : null;
-  if (result && G.friend && r.performer === 'me') { const j = judgePresses(r.notes, r.presses, r.step * 1000); Object.assign(result, tally(j.results, j.strays)); } // from the rounded presses, so both devices get the same number
+  if (result && G.friend && r.performer === 'me') { const j = judgePresses(r.notes, r.presses, r.step * 1000); Object.assign(result, tally(j.results, j.strays)); } // from the presses as the link will hold them, so both devices get the same number
   r.resolve(result);
 }
 function setNote(i, j) { // record a judgement on note i of the take, and show it
@@ -247,7 +247,7 @@ function press(lane, perfMs) {
   const r = G.run; if (!r || r.performer !== 'me') return;
   const tp = A.audibleTime(perfMs) - r.offset, seg = r.resp;
   if (tp < seg.start - 0.25 || tp >= seg.end + 0.05) return;
-  r.presses.push(Math.round((tp - seg.start) * 1000), lane); // kept so a friend's browser can play the take back
+  r.presses.push(pressMs((tp - seg.start) * 1000), lane); // kept, to the 4 ms a link holds, so a friend's browser can play the take back
   let best = -1, bd = 1e9;
   seg.notes.forEach((n, k) => { if (n.state) return; const d = Math.abs(tp - n.time); if (d < bd) { bd = d; best = k; } });
   let k, cls;
@@ -517,7 +517,7 @@ function finale() {
 // last thing this device did has not been sent yet }
 const charById = (id) => CHARS.find((c) => c.id === id);
 const progress = (L) => L.t.length * 2 - (L.t.length && !L.t[L.t.length - 1].b ? 1 : 0); // takes made so far
-const linkOf = async (L) => `${location.origin}${location.pathname}${location.search}#b=${await encodeBattle(forSending(L))}`;
+const linkOf = async (L) => `${location.origin}${location.pathname}${location.search}#b=${await encodeBattle(forSending(L), CHARS)}`;
 const typed = {}; // phrases built for a friend's verse, by voice and text
 async function lineFor(turn) { // the spoken phrase of a verse: ready-made, saved here, or built now
   const owner = charById(turn.ph.c || turn.ph.o);
