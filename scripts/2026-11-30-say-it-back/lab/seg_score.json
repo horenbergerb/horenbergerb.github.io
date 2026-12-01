@@ -1,0 +1,287 @@
+{
+ "af_heart_0.85": {
+  "listen": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 94.9,
+   "all_consonants_heard": 94.1,
+   "first_sound_heard": 95.2,
+   "vowel_heard": 99.6,
+   "extra_before_ms": 19.9,
+   "extra_after_ms": 7.1,
+   "any_extra_before": 31.8
+  },
+  "old-press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 77.0,
+   "all_consonants_heard": 77.3,
+   "first_sound_heard": 80.6,
+   "vowel_heard": 98.6,
+   "extra_before_ms": 15.8,
+   "extra_after_ms": 17.4,
+   "any_extra_before": 24.3
+  },
+  "old-whole": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 89.6,
+   "all_consonants_heard": 87.9,
+   "first_sound_heard": 89.4,
+   "vowel_heard": 98.8,
+   "extra_before_ms": 16.3,
+   "extra_after_ms": 16.4,
+   "any_extra_before": 24.1
+  },
+  "press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 90.3,
+   "all_consonants_heard": 90.1,
+   "first_sound_heard": 92.6,
+   "vowel_heard": 99.5,
+   "extra_before_ms": 20.8,
+   "extra_after_ms": 7.7,
+   "any_extra_before": 33.5
+  },
+  "aligner": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 95.1,
+   "all_consonants_heard": 94.3,
+   "first_sound_heard": 95.1,
+   "vowel_heard": 98.8,
+   "extra_before_ms": 18.0,
+   "extra_after_ms": 4.3,
+   "any_extra_before": 30.0
+  }
+ },
+ "am_michael_0.85": {
+  "listen": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 93.4,
+   "all_consonants_heard": 92.5,
+   "first_sound_heard": 94.2,
+   "vowel_heard": 99.3,
+   "extra_before_ms": 20.4,
+   "extra_after_ms": 11.4,
+   "any_extra_before": 30.0
+  },
+  "old-press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 75.5,
+   "all_consonants_heard": 74.9,
+   "first_sound_heard": 78.3,
+   "vowel_heard": 97.0,
+   "extra_before_ms": 16.6,
+   "extra_after_ms": 23.8,
+   "any_extra_before": 23.9
+  },
+  "old-whole": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 87.7,
+   "all_consonants_heard": 86.1,
+   "first_sound_heard": 87.5,
+   "vowel_heard": 97.5,
+   "extra_before_ms": 15.5,
+   "extra_after_ms": 23.5,
+   "any_extra_before": 22.7
+  },
+  "press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 88.2,
+   "all_consonants_heard": 87.9,
+   "first_sound_heard": 91.0,
+   "vowel_heard": 99.5,
+   "extra_before_ms": 20.6,
+   "extra_after_ms": 10.7,
+   "any_extra_before": 31.8
+  },
+  "aligner": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 95.6,
+   "all_consonants_heard": 94.9,
+   "first_sound_heard": 95.8,
+   "vowel_heard": 99.3,
+   "extra_before_ms": 18.5,
+   "extra_after_ms": 6.6,
+   "any_extra_before": 31.0
+  }
+ },
+ "af_bella_0.85": {
+  "listen": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 94.1,
+   "all_consonants_heard": 93.2,
+   "first_sound_heard": 94.7,
+   "vowel_heard": 99.3,
+   "extra_before_ms": 20.3,
+   "extra_after_ms": 7.6,
+   "any_extra_before": 32.1
+  },
+  "old-press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 76.5,
+   "all_consonants_heard": 75.6,
+   "first_sound_heard": 79.4,
+   "vowel_heard": 98.6,
+   "extra_before_ms": 16.0,
+   "extra_after_ms": 19.4,
+   "any_extra_before": 24.5
+  },
+  "old-whole": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 90.1,
+   "all_consonants_heard": 88.5,
+   "first_sound_heard": 89.6,
+   "vowel_heard": 98.6,
+   "extra_before_ms": 13.9,
+   "extra_after_ms": 18.4,
+   "any_extra_before": 22.5
+  },
+  "press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 87.7,
+   "all_consonants_heard": 87.7,
+   "first_sound_heard": 90.3,
+   "vowel_heard": 99.3,
+   "extra_before_ms": 21.1,
+   "extra_after_ms": 7.5,
+   "any_extra_before": 33.5
+  },
+  "aligner": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 95.3,
+   "all_consonants_heard": 94.5,
+   "first_sound_heard": 95.4,
+   "vowel_heard": 98.6,
+   "extra_before_ms": 19.0,
+   "extra_after_ms": 5.0,
+   "any_extra_before": 33.3
+  }
+ },
+ "bm_george_0.85": {
+  "listen": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 94.5,
+   "all_consonants_heard": 93.6,
+   "first_sound_heard": 94.9,
+   "vowel_heard": 99.8,
+   "extra_before_ms": 16.1,
+   "extra_after_ms": 11.5,
+   "any_extra_before": 23.3
+  },
+  "old-press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 71.2,
+   "all_consonants_heard": 69.8,
+   "first_sound_heard": 74.3,
+   "vowel_heard": 97.7,
+   "extra_before_ms": 16.5,
+   "extra_after_ms": 24.9,
+   "any_extra_before": 24.5
+  },
+  "old-whole": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 87.5,
+   "all_consonants_heard": 85.5,
+   "first_sound_heard": 86.6,
+   "vowel_heard": 97.2,
+   "extra_before_ms": 15.6,
+   "extra_after_ms": 26.5,
+   "any_extra_before": 20.1
+  },
+  "press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 89.9,
+   "all_consonants_heard": 89.4,
+   "first_sound_heard": 91.7,
+   "vowel_heard": 99.5,
+   "extra_before_ms": 16.8,
+   "extra_after_ms": 10.7,
+   "any_extra_before": 25.2
+  },
+  "aligner": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 95.4,
+   "all_consonants_heard": 94.7,
+   "first_sound_heard": 95.8,
+   "vowel_heard": 99.5,
+   "extra_before_ms": 15.7,
+   "extra_after_ms": 7.3,
+   "any_extra_before": 24.1
+  }
+ },
+ "af_heart_1": {
+  "listen": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 94.3,
+   "all_consonants_heard": 93.4,
+   "first_sound_heard": 94.5,
+   "vowel_heard": 99.3,
+   "extra_before_ms": 23.2,
+   "extra_after_ms": 9.0,
+   "any_extra_before": 36.7
+  },
+  "old-press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 82.2,
+   "all_consonants_heard": 81.9,
+   "first_sound_heard": 84.8,
+   "vowel_heard": 98.2,
+   "extra_before_ms": 12.7,
+   "extra_after_ms": 14.0,
+   "any_extra_before": 20.9
+  },
+  "old-whole": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 92.0,
+   "all_consonants_heard": 90.7,
+   "first_sound_heard": 91.4,
+   "vowel_heard": 98.2,
+   "extra_before_ms": 11.9,
+   "extra_after_ms": 13.3,
+   "any_extra_before": 18.7
+  },
+  "press": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 89.2,
+   "all_consonants_heard": 89.0,
+   "first_sound_heard": 91.5,
+   "vowel_heard": 99.5,
+   "extra_before_ms": 23.3,
+   "extra_after_ms": 8.9,
+   "any_extra_before": 36.9
+  },
+  "aligner": {
+   "syllables": 567,
+   "with_consonant_first": 454,
+   "consonants_heard": 95.1,
+   "all_consonants_heard": 94.3,
+   "first_sound_heard": 95.1,
+   "vowel_heard": 98.6,
+   "extra_before_ms": 19.6,
+   "extra_after_ms": 5.4,
+   "any_extra_before": 34.5
+  }
+ }
+}

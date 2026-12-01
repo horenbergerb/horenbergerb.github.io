@@ -1,0 +1,407 @@
+{
+ "portraitIdle": {
+  "vw": 390,
+  "vh": 844,
+  "overflowX": 0,
+  "coarse": true,
+  "stage": [
+   16,
+   292,
+   358,
+   256
+  ],
+  "grid": [
+   27,
+   436,
+   336,
+   72
+  ],
+  "pads": [
+   [
+    8,
+    710,
+    119,
+    124
+   ],
+   [
+    135,
+    710,
+    119,
+    124
+   ],
+   [
+    263,
+    710,
+    119,
+    124
+   ]
+  ],
+  "play": [
+   236,
+   10,
+   64,
+   44
+  ],
+  "scrollY": 0
+ },
+ "portraitPlay": {
+  "pct": 100,
+  "mean": 0.25320859206056684,
+  "min": -11.345060510691951,
+  "max": 23.62496950623516,
+  "states": {
+   "tight": 43
+  },
+  "geometryWhilePlaying": {
+   "vw": 390,
+   "vh": 844,
+   "overflowX": 0,
+   "coarse": true,
+   "stage": [
+    8,
+    417,
+    374,
+    279
+   ],
+   "grid": [
+    19,
+    566,
+    352,
+    90
+   ],
+   "pads": [
+    [
+     8,
+     710,
+     119,
+     124
+    ],
+    [
+     135,
+     710,
+     119,
+     124
+    ],
+    [
+     263,
+     710,
+     119,
+     124
+    ]
+   ],
+   "play": [
+    236,
+    10,
+    64,
+    44
+   ],
+   "scrollY": 0
+  }
+ },
+ "calibration": {
+  "offset": 95,
+  "stored": "95",
+  "message": "Timing offset set to 95 ms from 8 taps (they ranged from 77 to 103 ms)."
+ },
+ "latePlayCalibrated": {
+  "pct": 100,
+  "mean": -3.9347371554556028,
+  "min": -6.006363684043947,
+  "max": -1.0923335240633492,
+  "states": {
+   "tight": 43
+  },
+  "geometryWhilePlaying": {
+   "vw": 390,
+   "vh": 844,
+   "overflowX": 0,
+   "coarse": true,
+   "stage": [
+    8,
+    396,
+    374,
+    300
+   ],
+   "grid": [
+    19,
+    545,
+    352,
+    90
+   ],
+   "pads": [
+    [
+     8,
+     710,
+     119,
+     124
+    ],
+    [
+     135,
+     710,
+     119,
+     124
+    ],
+    [
+     263,
+     710,
+     119,
+     124
+    ]
+   ],
+   "play": [
+    236,
+    10,
+    64,
+    44
+   ],
+   "scrollY": 0
+  }
+ },
+ "latePlayUncalibrated": {
+  "pct": 40.74418604651163,
+  "mean": 38.22110871052415,
+  "min": -48.28999985696214,
+  "max": 94.08960586985415,
+  "states": {
+   "loose": 14,
+   "miss": 9,
+   "good": 13,
+   "wrong": 5,
+   "tight": 2
+  },
+  "geometryWhilePlaying": {
+   "vw": 390,
+   "vh": 844,
+   "overflowX": 0,
+   "coarse": true,
+   "stage": [
+    8,
+    396,
+    374,
+    300
+   ],
+   "grid": [
+    19,
+    545,
+    352,
+    90
+   ],
+   "pads": [
+    [
+     8,
+     710,
+     119,
+     124
+    ],
+    [
+     135,
+     710,
+     119,
+     124
+    ],
+    [
+     263,
+     710,
+     119,
+     124
+    ]
+   ],
+   "play": [
+    236,
+    10,
+    64,
+    44
+   ],
+   "scrollY": 0
+  }
+ },
+ "small": {
+  "vw": 360,
+  "vh": 640,
+  "overflowX": 0,
+  "coarse": true,
+  "stage": [
+   8,
+   213,
+   344,
+   279
+  ],
+  "grid": [
+   19,
+   362,
+   322,
+   90
+  ],
+  "pads": [
+   [
+    8,
+    506,
+    109,
+    124
+   ],
+   [
+    125,
+    506,
+    109,
+    124
+   ],
+   [
+    243,
+    506,
+    109,
+    124
+   ]
+  ],
+  "play": [
+   206,
+   10,
+   64,
+   44
+  ],
+  "scrollY": 0,
+  "gridBottom": 452,
+  "padsTop": 506,
+  "clear": 54
+ },
+ "landscape": {
+  "vw": 740,
+  "vh": 360,
+  "overflowX": 0,
+  "coarse": true,
+  "stage": [
+   16,
+   44,
+   708,
+   142
+  ],
+  "grid": [
+   27,
+   128,
+   686,
+   51
+  ],
+  "pads": [
+   [
+    8,
+    296,
+    235,
+    58
+   ],
+   [
+    253,
+    296,
+    235,
+    58
+   ],
+   [
+    497,
+    296,
+    235,
+    58
+   ]
+  ],
+  "play": [
+   594,
+   6,
+   60,
+   34
+  ],
+  "scrollY": 0,
+  "gridBottom": 179,
+  "padsTop": 296,
+  "clear": 117
+ },
+ "buildWorkerFirst": {
+  "label": "worker, first build (includes download)",
+  "ms": 19715,
+  "audio": 9.575,
+  "lines": 3,
+  "longestFreezeMs": 51,
+  "status": "Built 3 lines in 19.7 s and saved them on this device. Press Play."
+ },
+ "buildWorker": {
+  "label": "worker, model loaded",
+  "ms": 17152,
+  "audio": 9.575,
+  "lines": 3,
+  "longestFreezeMs": 50,
+  "status": "Built 3 lines in 17.1 s and saved them on this device. Press Play."
+ },
+ "customGeometry": {
+  "vw": 390,
+  "vh": 844,
+  "overflowX": 0,
+  "coarse": true,
+  "stage": [
+   16,
+   292,
+   358,
+   305
+  ],
+  "grid": [
+   27,
+   485,
+   336,
+   72
+  ],
+  "pads": [
+   [
+    8,
+    710,
+    119,
+    124
+   ],
+   [
+    135,
+    710,
+    119,
+    124
+   ],
+   [
+    263,
+    710,
+    119,
+    124
+   ]
+  ],
+  "play": [
+   236,
+   10,
+   64,
+   44
+  ],
+  "scrollY": 0
+ },
+ "buildInlineFirst": {
+  "label": "page thread, first build",
+  "ms": 18248,
+  "audio": 9.575,
+  "lines": 3,
+  "longestFreezeMs": 6265,
+  "status": "Built 3 lines in 18.2 s and saved them on this device. Press Play."
+ },
+ "buildInline": {
+  "label": "page thread, model loaded",
+  "ms": 16960,
+  "audio": 9.575,
+  "lines": 3,
+  "longestFreezeMs": 11791,
+  "status": "Built 3 lines in 17.0 s and saved them on this device. Press Play."
+ },
+ "buildInlineSlow4": {
+  "label": "page thread, CPU slowed 4x",
+  "ms": 70316,
+  "audio": 9.575,
+  "lines": 3,
+  "longestFreezeMs": 25262,
+  "status": "Built 3 lines in 70.3 s and saved them on this device. Press Play."
+ },
+ "savedSong": {
+  "lines": [
+   "My neighbor's cat is plotting something sinister",
+   "Unbelievable rhythm in the kitchen, yeah",
+   "Strawberries, blueberries, raspberries, cream"
+  ],
+  "msg": "These are the lines you built last time. The demo is under \"Write your own lines\"."
+ }
+}

@@ -1,0 +1,1628 @@
+{
+ "label": "before",
+ "base": "http://127.0.0.1:4010/artifacts/say-it-back/",
+ "conditions": [
+  {
+   "name": "fixed taps, extra 0",
+   "extraMs": 0,
+   "bpm": 88,
+   "devMs": 34.7,
+   "stepMs": 170.5,
+   "right": 3,
+   "n": 6,
+   "onGrid": 4,
+   "lateSteps": {
+    "0": 3,
+    "1": 3
+   },
+   "medianHeardLateMs": 170.5,
+   "rows": [
+    {
+     "d": -70,
+     "slotOff": 0,
+     "how": "snap",
+     "heardLate": 0,
+     "heardSteps": 0,
+     "note": ""
+    },
+    {
+     "d": -30,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 51.9,
+     "heardSteps": 0.304,
+     "note": ""
+    },
+    {
+     "d": 0,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 84.7,
+     "heardSteps": 0.497,
+     "note": ""
+    },
+    {
+     "d": 25,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 50,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 90,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "32 jittered taps, extra 0",
+   "extraMs": 0,
+   "bpm": 88,
+   "devMs": 41.7,
+   "stepMs": 170.5,
+   "right": 15,
+   "n": 32,
+   "onGrid": 18,
+   "lateSteps": {
+    "0": 11,
+    "1": 21
+   },
+   "medianHeardLateMs": 170.5,
+   "rows": [
+    {
+     "d": -9,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 83,
+     "heardSteps": 0.487,
+     "note": ""
+    },
+    {
+     "d": 29,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 74.1,
+     "heardSteps": 0.434,
+     "note": ""
+    },
+    {
+     "d": 42,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 76.6,
+     "heardSteps": 0.449,
+     "note": ""
+    },
+    {
+     "d": 7,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 89,
+     "heardSteps": 0.522,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -62,
+     "slotOff": 0,
+     "how": "snap",
+     "heardLate": 0,
+     "heardSteps": 0,
+     "note": ""
+    },
+    {
+     "d": -16,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 81.7,
+     "heardSteps": 0.479,
+     "note": ""
+    },
+    {
+     "d": -32,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 61.2,
+     "heardSteps": 0.359,
+     "note": ""
+    },
+    {
+     "d": 8,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -36,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 62.9,
+     "heardSteps": 0.369,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -24,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 64.6,
+     "heardSteps": 0.379,
+     "note": ""
+    },
+    {
+     "d": -42,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 54.8,
+     "heardSteps": 0.321,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 87.6,
+     "heardSteps": 0.514,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 90.2,
+     "heardSteps": 0.529,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 26,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -21,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 72.2,
+     "heardSteps": 0.424,
+     "note": ""
+    },
+    {
+     "d": -1,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 94.4,
+     "heardSteps": 0.554,
+     "note": ""
+    },
+    {
+     "d": -34,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 63.3,
+     "heardSteps": 0.371,
+     "note": ""
+    },
+    {
+     "d": 37,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 39,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 33,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "fixed taps, extra 60",
+   "extraMs": 60,
+   "bpm": 88,
+   "devMs": 36.6,
+   "stepMs": 170.5,
+   "right": 1,
+   "n": 6,
+   "onGrid": 4,
+   "lateSteps": {
+    "0": 1,
+    "1": 5
+   },
+   "medianHeardLateMs": 170.5,
+   "rows": [
+    {
+     "d": -70,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 72.4,
+     "heardSteps": 0.425,
+     "note": ""
+    },
+    {
+     "d": -30,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 0,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 25,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 50,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 90,
+     "slotOff": 1,
+     "how": "now",
+     "heardLate": 236.6,
+     "heardSteps": 1.388,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "32 jittered taps, extra 60",
+   "extraMs": 60,
+   "bpm": 88,
+   "devMs": 43.5,
+   "stepMs": 170.5,
+   "right": 1,
+   "n": 32,
+   "onGrid": 31,
+   "lateSteps": {
+    "1": 32
+   },
+   "medianHeardLateMs": 170.5,
+   "rows": [
+    {
+     "d": -9,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 29,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 42,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 7,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -62,
+     "slotOff": 0,
+     "how": "now",
+     "heardLate": 91.5,
+     "heardSteps": 0.537,
+     "note": ""
+    },
+    {
+     "d": -16,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -32,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 8,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -36,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -24,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -42,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 26,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -21,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -1,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": -34,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 37,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 39,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 33,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 1,
+     "how": "snap",
+     "heardLate": 170.5,
+     "heardSteps": 1,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "fixed taps, extra 200",
+   "extraMs": 200,
+   "bpm": 88,
+   "devMs": 41.8,
+   "stepMs": 170.5,
+   "right": 0,
+   "n": 6,
+   "onGrid": 4,
+   "lateSteps": {
+    "1": 1,
+    "2": 5
+   },
+   "medianHeardLateMs": 340.9,
+   "rows": [
+    {
+     "d": -70,
+     "slotOff": 1,
+     "how": "now",
+     "heardLate": 221.7,
+     "heardSteps": 1.301,
+     "note": ""
+    },
+    {
+     "d": -30,
+     "slotOff": 1,
+     "how": "now",
+     "heardLate": 265.2,
+     "heardSteps": 1.556,
+     "note": ""
+    },
+    {
+     "d": 0,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 25,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 50,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 90,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "32 jittered taps, extra 200",
+   "extraMs": 200,
+   "bpm": 88,
+   "devMs": 43,
+   "stepMs": 170.5,
+   "right": 0,
+   "n": 32,
+   "onGrid": 28,
+   "lateSteps": {
+    "1": 1,
+    "2": 31
+   },
+   "medianHeardLateMs": 340.9,
+   "rows": [
+    {
+     "d": -9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 29,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 42,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -62,
+     "slotOff": 1,
+     "how": "now",
+     "heardLate": 230.2,
+     "heardSteps": 1.35,
+     "note": ""
+    },
+    {
+     "d": -16,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -32,
+     "slotOff": 1,
+     "how": "now",
+     "heardLate": 263.9,
+     "heardSteps": 1.548,
+     "note": ""
+    },
+    {
+     "d": 8,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -36,
+     "slotOff": 1,
+     "how": "now",
+     "heardLate": 260.2,
+     "heardSteps": 1.527,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -24,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -42,
+     "slotOff": 1,
+     "how": "now",
+     "heardLate": 257.5,
+     "heardSteps": 1.51,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 26,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -21,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -1,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -34,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 37,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 39,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 33,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "fixed taps, extra 280",
+   "extraMs": 280,
+   "bpm": 88,
+   "devMs": 38.1,
+   "stepMs": 170.5,
+   "right": 0,
+   "n": 6,
+   "onGrid": 4,
+   "lateSteps": {
+    "2": 4,
+    "3": 2
+   },
+   "medianHeardLateMs": 394.9,
+   "rows": [
+    {
+     "d": -70,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -30,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 0,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 25,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 394.9,
+     "heardSteps": 2.317,
+     "note": ""
+    },
+    {
+     "d": 50,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 427.8,
+     "heardSteps": 2.51,
+     "note": ""
+    },
+    {
+     "d": 90,
+     "slotOff": 3,
+     "how": "snap",
+     "heardLate": 511.4,
+     "heardSteps": 3,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "32 jittered taps, extra 280",
+   "extraMs": 280,
+   "bpm": 88,
+   "devMs": 37.5,
+   "stepMs": 170.5,
+   "right": 0,
+   "n": 32,
+   "onGrid": 24,
+   "lateSteps": {
+    "2": 32
+   },
+   "medianHeardLateMs": 340.9,
+   "rows": [
+    {
+     "d": -9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 29,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 393.2,
+     "heardSteps": 2.307,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 42,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 405.6,
+     "heardSteps": 2.379,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -62,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -16,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -32,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 8,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -36,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -24,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -42,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 398.7,
+     "heardSteps": 2.339,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 26,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 391.4,
+     "heardSteps": 2.296,
+     "note": ""
+    },
+    {
+     "d": -21,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -1,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -34,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 340.9,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 37,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 405.5,
+     "heardSteps": 2.379,
+     "note": ""
+    },
+    {
+     "d": 39,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 406.3,
+     "heardSteps": 2.384,
+     "note": ""
+    },
+    {
+     "d": 33,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 396.5,
+     "heardSteps": 2.326,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 397.3,
+     "heardSteps": 2.331,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "32 jittered taps, extra 200, tempo 110",
+   "extraMs": 200,
+   "bpm": 110,
+   "devMs": 43.2,
+   "stepMs": 136.4,
+   "right": 0,
+   "n": 32,
+   "onGrid": 28,
+   "lateSteps": {
+    "2": 32
+   },
+   "medianHeardLateMs": 272.7,
+   "rows": [
+    {
+     "d": -9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 29,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 42,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 340.7,
+     "heardSteps": 2.499,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 12,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -62,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -16,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -32,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 8,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -36,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 9,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -24,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -42,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 3,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -7,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 19,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 26,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -21,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -1,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": -34,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    },
+    {
+     "d": 37,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 325.7,
+     "heardSteps": 2.388,
+     "note": ""
+    },
+    {
+     "d": 39,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 334.9,
+     "heardSteps": 2.456,
+     "note": ""
+    },
+    {
+     "d": 33,
+     "slotOff": 2,
+     "how": "now",
+     "heardLate": 322.8,
+     "heardSteps": 2.367,
+     "note": ""
+    },
+    {
+     "d": 27,
+     "slotOff": 2,
+     "how": "snap",
+     "heardLate": 272.7,
+     "heardSteps": 2,
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#231942">
+<title>Say It Back: Freestyle Battle</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-screen="title" data-phase="">
+<main id="app">
+
+  <section id="s-title" class="screen">
+    <div class="rays"></div>
+    <div class="titlebox">
+      <h1 class="logo" id="logo" aria-label="Say It Back"></h1>
+      <div class="ribbon">FREESTYLE BATTLE</div>
+      <div class="lineup" id="lineup"></div>
+      <div class="cbtns"><button class="btn big go" id="start">START</button><button class="btn big" id="friend">VS A FRIEND</button></div>
+      <p class="how">Write a phrase. Chop it into a flip. Rap it back. Then your rival has to do it better. Against a friend, you take turns by sending each other a link.</p>
+      <p class="status" id="titleNote"></p>
+      <div class="mybattles" id="mybattles"></div>
+      <p class="links"><button class="link" id="gear0">Sound and timing</button> · <a href="../">Practice room</a> · <a href="/2026/11/30/a-freestyle-battle-from-typed-phrases.html">How it works</a></p>
+    </div>
+  </section>
+
+  <section id="s-pick" class="screen">
+    <div class="rays"></div>
+    <h2 class="sticker" id="pickTitle">PICK YOUR MC</h2>
+    <label class="namerow">Your name <input id="fname" type="text" maxlength="16" autocomplete="nickname" spellcheck="false" placeholder="so they know who sent it"></label>
+    <div class="cards" id="cards"></div>
+    <div class="pickfoot">
+      <button class="btn" id="pickBack">Back</button>
+      <div class="seg" id="verses" role="group" aria-label="Length of the battle"><span>Verses</span><button class="btn" data-v="2">2</button><button class="btn on" data-v="4">4</button><button class="btn" data-v="6">6</button></div>
+    </div>
+  </section>
+
+  <section id="s-vs" class="screen">
+    <div class="rays"></div>
+    <div class="vs"><div class="vsfig" id="vsMe"></div><div class="vsmark sticker">VS</div><div class="vsfig" id="vsOpp"></div></div>
+    <div class="vsnames sticker" id="vsNames"></div>
+    <div class="status" id="vsStatus">Warming up the mics…</div>
+  </section>
+
+  <section id="s-inbox" class="screen">
+    <div class="rays"></div>
+    <h2 class="sticker" id="inboxTitle"></h2>
+    <div class="finalfig" id="inboxFig"></div>
+    <div class="finalsay" id="inboxText"></div>
+    <div class="cbtns"><button class="btn big go" id="inboxGo">LET'S GO</button></div>
+    <div class="status linknote" id="inboxNote"></div>
+  </section>
+
+  <section id="s-link" class="screen">
+    <div class="rays"></div>
+    <h2 class="sticker" id="linkTitle"></h2>
+    <div class="finalfig still" id="linkFig"></div>
+    <div class="finalsay" id="linkText"></div>
+    <input id="linkUrl" class="linkurl" type="text" readonly aria-label="The link to send">
+    <div class="cbtns"><button class="btn big go" id="linkCopy">Copy link</button><button class="btn big" id="linkShare" hidden>Share…</button><button class="btn" id="linkDone">Done</button></div>
+    <div class="status linknote" id="linkNote"></div>
+  </section>
+
+  <section id="s-battle" class="screen">
+    <header class="bar">
+      <button class="icon" id="quit" aria-label="Leave the battle" title="Leave the battle">✕</button>
+      <div class="verse" id="verseLabel"></div>
+      <div class="pips" id="pips" aria-label="Verses won"></div>
+      <button class="icon" id="gear" aria-label="Sound and timing" title="Sound and timing">♪</button>
+    </header>
+    <div class="stage" id="stage">
+      <div class="rays"></div><div class="dots"></div><div class="floor"></div>
+      <div class="banner sticker" id="banner"></div>
+      <div class="mc me off" id="mcMe"><div class="bubble" id="bubMe"><span class="btext"></span><div class="trail" id="ftrail" aria-live="off"></div></div><div class="figure"></div><div class="tag"><b class="nm"></b><i class="pct"></i></div></div>
+      <div class="mc opp off" id="mcOpp"><div class="bubble" id="bubOpp"><span class="btext"></span><div class="trail" id="otrail" aria-live="off"></div></div><div class="figure"></div><div class="tag"><b class="nm"></b><i class="pct"></i></div></div>
+      <div id="pops"></div>
+    </div>
+
+    <div class="deck">
+      <div class="panel" id="p-write">
+        <form id="wform" class="wrow"><input id="wtext" type="text" maxlength="90" autocomplete="off" autocapitalize="sentences" enterkeyhint="go" spellcheck="false" placeholder="Type your phrase (about 14 syllables at most)"><button class="btn go" id="wbuild">Speak it</button></form>
+        <div class="status" id="wstatus">Typing your own needs a 92 MB speech model; the page asks before fetching it. Nothing you type leaves the page.</div>
+        <div class="wlabel" id="wlabel"></div>
+        <div class="wchips" id="wchips"></div>
+      </div>
+      <div class="panel" id="p-flip">
+        <div class="frow">
+          <button class="btn sm" id="fbeat">Stop beat</button>
+          <button class="btn sm" id="fplain" title="Lay the phrase on the loop the way it was spoken">Plain line</button>
+          <button class="btn sm" id="fclear">Clear</button>
+          <button class="btn go" id="flock" disabled>Lock it in</button>
+        </div>
+        <div class="loop" id="floop" aria-label="Your flip: two bars, one square per sixteenth note"></div>
+        <p class="fnote" id="fnote" hidden></p>
+        <div class="fcap"><span class="hint" id="fhint"></span><span class="heat" id="heat" title="How hard this flip is to rap back"></span></div>
+      </div>
+      <div class="panel" id="p-chart">
+        <div class="chart" id="chart"></div>
+        <div class="hud"><span id="msg"></span><b id="score"></b></div>
+      </div>
+      <div class="panel" id="p-choice">
+        <div class="cmsg" id="cmsg"></div>
+        <div class="cbtns" id="cbtns"></div>
+      </div>
+    </div>
+    <div class="board" id="fboard"></div>
+    <div class="pads" id="pads"></div>
+  </section>
+
+  <section id="s-final" class="screen">
+    <div class="rays"></div>
+    <h2 class="sticker" id="finalTitle"></h2>
+    <div class="finalfig" id="finalFig"></div>
+    <div class="finalsay" id="finalSay"></div>
+    <table class="rows" id="finalRows"></table>
+    <div class="cbtns"><button class="btn big go" id="sendResult">Send them the result</button><button class="btn big go" id="rematch">Rematch</button><button class="btn" id="newmcs">New MCs</button><button class="btn" id="toTitle">Done</button></div>
+  </section>
+
+  <div class="modal" id="ttsAsk" hidden>
+    <div class="sheet">
+      <h3>Download the voice?</h3>
+      <p class="asktext" id="ttsWhy"></p>
+      <p class="status">That is a speech model of about 92 MB from Hugging Face, plus about 25 MB of code from jsDelivr. On a phone, Wi-Fi is a good idea. It is fetched once and then kept by your browser where the browser allows it. What you type is spoken on this device and is not sent anywhere.</p>
+      <div class="cbtns"><button class="btn go" id="ttsYes">Download and go on</button><button class="btn" id="ttsNo">Not now</button></div>
+    </div>
+  </div>
+  <div class="modal" id="settings" hidden>
+    <div class="sheet">
+      <h3>Sound and timing</h3>
+      <label>Tempo <input id="bpm" type="range" min="70" max="120" value="88"> <span id="bpmv">88</span></label>
+      <label title="How late your taps arrive on this device. Calibrate sets it for you.">Timing offset <input id="offset" type="range" min="-300" max="300" value="0" step="5"> <span><span id="offv">0</span> ms</span></label>
+      <p class="status">Wireless headphones delay everything by about a quarter of a second. Calibrate once so your taps are judged fairly; your own syllables will still reach your ears late.</p>
+      <div class="caldots" id="caldots"></div>
+      <div class="status" id="calmsg"></div>
+      <div class="cbtns"><button class="btn" id="calib">Calibrate by tapping</button><button class="btn tap" id="caltap" hidden>TAP</button><button class="btn go" id="closeSettings">Done</button></div>
+    </div>
+  </div>
+</main>
+<script type="module" src="battle.js"></script>
+</body>
+</html>
