@@ -9,7 +9,7 @@
 import { LANES, WINDOWS, CUTS, rechart } from '../engine.js';
 import { initFreestyle } from '../freestyle.js';
 import { createAudio } from './audio.js';
-import { clipOf, clipFor, clipsFor } from '../clips.js';
+import { clipOf, clipFor, clipsFor, layOut, giveWay } from '../clips.js';
 import { CHARS } from './chars.js';
 import { LOOP, MIN_HITS, STRAY, rng, notesOf, heat, tally, judgeNote, judgePresses, cpuTake, makeFlip, plainFlip, rankOf } from './brain.js';
 import { encodeBattle, decodeBattle, cleanName, flipToText, textToFlip, newId, forSending, outcome, records, remember, LINK_VERSION } from './friend.js';
@@ -163,20 +163,17 @@ const clip = (line, k, room) => clipFor(A.ctx, line, k, room);
 function scheduleVoice(bus, line, items, who, detune) {
   items = items.slice().sort((a, b) => a.t - b.t);
   const rate = (x) => 2 ** ((detune + (x.det || 0)) / 1200), C = clipsFor(A.ctx, line, items.map((x) => x.note.k), items.map((x) => x.t), (i) => rate(items[i]));
-  const want = items.map((x, k) => x.t - C[k].lead / rate(x)), at = [];
-  items.forEach((x, k) => at.push(k ? Math.max(want[k], at[k - 1] + 0.03) : want[k]));
+  const lay = layOut(C, items.map((x) => x.t), (i) => rate(items[i]));
   items.forEach((x, k) => {
-    const off = (at[k] - want[k]) * rate(x);
-    let dur = (C[k].dur - off) / rate(x);
-    if (k + 1 < items.length) dur = Math.min(dur, at[k + 1] - at[k] + 0.012);
-    if (dur > 0.02) A.playSlice(bus, C[k].buffer, at[k], off, dur, 1, detune + (x.det || 0));
+    const { at, off, dur } = lay[k];
+    if (dur > 0.02) A.playSlice(bus, C[k].buffer, at, off, dur, 1, detune + (x.det || 0));
     G.says.push({ t: x.t, who, lane: x.lane ?? x.note.lane, label: x.note.label, dur, i: x.i });
   });
 }
 function speak(line, k, detune) { // a syllable the player triggers: the whole piece, at once, consonant first
-  const c = clipOf(A.ctx, line, k, true), run = G.run, now = A.ctx.currentTime;
-  A.choke(run.voice, now);
-  run.voice = A.playSlice(run.bus, c.buffer, now, 0, c.dur / 2 ** (detune / 1200), 1.1, detune);
+  const c = clipOf(A.ctx, line, k, true), run = G.run, now = A.ctx.currentTime, rate = 2 ** (detune / 1200);
+  if (run.voice) A.choke(run.voice, giveWay(now, run.voice.vowel, now + c.lead / rate) - 0.012); // the syllable before keeps a moment of its vowel
+  run.voice = A.playSlice(run.bus, c.buffer, now, 0, c.dur / rate, 1.1, detune); run.voice.vowel = now + c.lead / rate;
 }
 
 // ---------- a run: count in, an optional clean listen, then somebody's take ----------
@@ -210,6 +207,8 @@ function performRun(o) {
         const items = [];
         o.cpu.forEach((c, i) => { if (!c.miss) items.push({ note: o.notes[i], i, t: resp.notes[i].time + c.err / 1000, lane: c.lane, det: c.state === 'wrong' ? -500 : 0 }); });
         scheduleVoice(bus, o.line, items, 'opp', detuneFor('opp', o.line));
+        // a note they miss altogether would be a hole in the rap with nothing to say why: mark it with a low blip
+        o.cpu.forEach((c, i) => { if (c.miss) A.tone(bus, resp.notes[i].time, 165, 0.1, 0.2, 'triangle'); });
       }
       t += 2 * bar;
     }

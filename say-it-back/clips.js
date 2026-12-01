@@ -20,8 +20,25 @@ export function clipFor(ctx, line, k, room) {
   return room >= w.lead ? w : clipOf(ctx, line, k, true);
 }
 // For a run of pieces whose vowels are due at the times `t` (ascending): which clip each gets. A piece may start
-// only once the piece before it has had `hold` seconds of its vowel.
+// only once the piece before it has had `HOLD` seconds of its vowel. `pairs` holds each piece's [roomy, tight] clip.
 export const HOLD = 0.07;
-export function clipsFor(ctx, line, ks, t, rate = () => 1) {
-  return ks.map((k, i) => { const w = clipOf(ctx, line, k, false); return i === 0 || t[i] - w.lead / rate(i) >= t[i - 1] + HOLD ? w : clipOf(ctx, line, k, true); });
+export const pickClips = (pairs, t, rate = () => 1) => pairs.map(([w, tight], i) => (i === 0 || t[i] - w.lead / rate(i) >= t[i - 1] + HOLD ? w : tight));
+export const clipsFor = (ctx, line, ks, t, rate) => pickClips(ks.map((k) => [clipOf(ctx, line, k, false), clipOf(ctx, line, k, true)]), t, rate);
+// When each piece of such a run starts, where in its clip, and for how long. A piece starts early by its lead so its
+// vowel arrives on time. It gives way to the next piece, but not the moment the next one starts: the next piece
+// begins with consonants, and if the vowel before stopped there, a quick run of syllables would lose most of its
+// vowels (in the lab, one syllable in six of the fastest rival's lost over half of itself). So a piece keeps sounding
+// under the next one's consonants until it has had VOWEL seconds of its own vowel, or until the next vowel is due.
+export const VOWEL = 0.12;
+export function layOut(C, t, rate = () => 1) {
+  const want = C.map((c, i) => t[i] - c.lead / rate(i)), at = [];
+  C.forEach((c, i) => at.push(i ? Math.max(want[i], at[i - 1] + 0.03) : want[i]));
+  return C.map((c, i) => {
+    const off = (at[i] - want[i]) * rate(i);
+    let dur = (c.dur - off) / rate(i);
+    if (i + 1 < C.length) dur = Math.min(dur, giveWay(at[i + 1], t[i], t[i + 1]) - at[i]);
+    return { at: at[i], off, dur };
+  });
 }
+// The moment a sounding piece (vowel at `vowel`) stops for a piece that starts at `start` with its vowel at `next`.
+export const giveWay = (start, vowel, next) => Math.max(start + 0.012, Math.min(vowel + VOWEL, next - 0.01));

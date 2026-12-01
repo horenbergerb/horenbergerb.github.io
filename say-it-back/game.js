@@ -1,7 +1,7 @@
 // Say It Back: the page. Sound through Web Audio, speech through Kokoro (loaded only when you build your own lines).
 import { LANES, WINDOWS, CUTS, judge, rechart } from './engine.js';
 import { initFreestyle } from './freestyle.js';
-import { clipOf, clipFor, clipsFor } from './clips.js';
+import { clipOf, clipFor, clipsFor, layOut, giveWay } from './clips.js';
 
 const Q = new URLSearchParams(location.search);
 const VENDOR = Q.get('vendor'); // tests point this at local copies of the two libraries
@@ -86,23 +86,17 @@ function scheduleBars(dest, start, bars, step, barIndex, quiet) {
 }
 function scheduleTeacher(dest, line, start, step) {
   const P = line.pieces, due = P.map((p) => start + p.step * step), C = clipsFor(ctx, line, P.map((p, k) => k), due);
-  const want = P.map((p, k) => due[k] - C[k].lead); // the vowel, not the first consonant, sits on the grid
-  const at = [];
-  P.forEach((p, k) => { at.push(k ? Math.max(want[k], at[k - 1] + 0.03) : want[k]); });
-  P.forEach((p, k) => {
-    const off = at[k] - want[k];
-    let dur = C[k].dur - off;
-    if (k + 1 < P.length) dur = Math.min(dur, at[k + 1] - at[k] + 0.012);
-    if (dur > 0.02) playSlice(dest, C[k].buffer, at[k], off, dur, 1);
-  });
+  layOut(C, due).forEach((L, k) => { if (L.dur > 0.02) playSlice(dest, C[k].buffer, L.at, L.off, L.dur, 1); }); // the vowel, not the first consonant, sits on the grid
 }
 function speak(line, k, detune = 0) {
   const c = clipOf(ctx, line, k, true);
-  if (playerVoice && playerVoice.end > ctx.currentTime) { // choke what was sounding
-    const g = playerVoice.g.gain; g.cancelScheduledValues(ctx.currentTime); g.setValueAtTime(g.value, ctx.currentTime); g.linearRampToValueAtTime(0, ctx.currentTime + 0.012);
-    playerVoice.src.stop(ctx.currentTime + 0.02);
+  const now = ctx.currentTime;
+  if (playerVoice && playerVoice.end > now) { // what was sounding gives way, once it has had a moment of its vowel
+    const at = giveWay(now, playerVoice.vowel, now + c.lead) - 0.012, g = playerVoice.g.gain;
+    if (at < playerVoice.end) { g.cancelScheduledValues(at); g.setValueAtTime(1.1, at); g.linearRampToValueAtTime(0, at + 0.012); playerVoice.src.stop(at + 0.02); }
   }
-  playerVoice = playSlice(run ? run.bus : master, c.buffer, ctx.currentTime, 0, c.dur, 1.1, detune); // the whole piece, consonant first
+  playerVoice = playSlice(run ? run.bus : master, c.buffer, now, 0, c.dur, 1.1, detune); // the whole piece, consonant first
+  playerVoice.vowel = now + c.lead;
 }
 
 // ---------- a run ----------

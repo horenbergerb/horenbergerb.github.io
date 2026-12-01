@@ -53,11 +53,13 @@ export function initFreestyle(api) {
     const ctx = api.ctx(), line = song().lines[e.line], p = line.pieces[e.k], now = ctx.currentTime;
     const c = api.clip(line, e.k, vowelAt == null ? 0 : Math.min(vowelAt - now, vowelAt - (F.lastVowel ?? -1) - 0.07));
     const start = vowelAt == null ? now : Math.max(now, vowelAt - c.lead);
-    for (const v of F.voices) { // one voice at a time: whatever is sounding gives way
-      if (v.start < start && v.end > start) { const g = v.g.gain; g.cancelScheduledValues(start); g.setValueAtTime(1.1, start); g.linearRampToValueAtTime(0, start + 0.012); try { v.src.stop(start + 0.03); } catch (err) { /* already stopped */ } v.end = start + 0.012; }
+    for (const v of F.voices) { // whatever is sounding gives way, but only once it has had a moment of its own vowel:
+      if (v.start >= start || v.end <= start) continue; // the new piece opens with consonants, and a vowel can sound under those
+      const at = Math.max(start, Math.min(v.vowel + 0.12, start + c.lead - 0.01));
+      if (at < v.end) { const g = v.g.gain; g.cancelScheduledValues(at); g.setValueAtTime(1.1, at); g.linearRampToValueAtTime(0, at + 0.012); try { v.src.stop(at + 0.03); } catch (err) { /* already stopped */ } v.end = at + 0.012; }
     }
     const v = api.playSlice(F.beat ? F.beat.bus : api.master(), c.buffer, start, 0, c.dur, 1.1);
-    v.start = start; F.voices = F.voices.filter((x) => x.end > now - 0.1); F.voices.push(v);
+    v.start = start; v.vowel = start + c.lead; F.voices = F.voices.filter((x) => x.end > now - 0.1); F.voices.push(v);
     F.lastVowel = start + c.lead;
     F.log.push({ line: e.line, k: e.k, start, vowel: start + c.lead, how }); if (F.log.length > 300) F.log.shift();
     setTimeout(() => heard(e, how), Math.max(0, (start - heardNow()) * 1000));
