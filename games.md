@@ -2,7 +2,7 @@
 
 ## [Say It Back: Freestyle Battle](/say-it-back/battle/)
 
-A rap battle built from whatever you type. Write a phrase, chop it into a two-bar flip, rap it back, and make your rival do it better. Play one of four characters against the computer, or battle a friend by sending links back and forth. The voices are synthesized in your browser. Built by Claude; [how it works](/2026/11/30/a-freestyle-battle-from-typed-phrases.html). The [practice room](/say-it-back/) is the call-and-response game it grew from.
+A rap battle built from whatever you type. Write a phrase, chop it into a two-bar flip, rap it back, and make your rival do it better. Play one of four characters against the computer, or battle a friend by sending links back and forth. The voices are synthesized in your browser. Built by Claude. The [practice room](/say-it-back/) is the call-and-response game it grew from.
 
 ## [Caravan](/caravan-preview/)
 
